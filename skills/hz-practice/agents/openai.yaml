@@ -1,0 +1,4 @@
+interface:
+  display_name: "hz刷题法"
+  short_description: "综合考试线索生成可作答的预测卷和变式，批改后单独复刷本次错题"
+  default_prompt: "用 $hz-practice 制作带变式的整卷训练网页，待我完成后批改并生成本次错题本。"

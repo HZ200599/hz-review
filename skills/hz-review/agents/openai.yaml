@@ -1,4 +1,0 @@
-interface:
-  display_name: "hz复习法"
-  short_description: "从考试线索筛选高价值考点，生成可作答整卷、变式和单次错题本"
-  default_prompt: "用 $hz-review 按本次课程材料和最新考试信息制作整卷训练，完成后批改并生成本次错题本。"

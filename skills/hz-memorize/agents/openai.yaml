@@ -1,0 +1,4 @@
+interface:
+  display_name: "hz背诵法"
+  short_description: "从课程资料提炼得分点，制作单屏背题卡并管理多轮记忆记录"
+  default_prompt: "用 $hz-memorize 依据课程范围生成单屏问答背题卡，支持多轮复习和记录互导。"
